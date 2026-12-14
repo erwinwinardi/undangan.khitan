@@ -1,416 +1,129 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#526b57">
-<title>Walimatul Khitan | M. Assyaqi Alghifari</title>
-
+<meta name="theme-color" content="#64745e">
+<title>Undangan Khitanan | M. Assyaqi Alghifari</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root {
-  --green:#526b57;
-  --dark:#263d30;
-  --sage:#e8eee5;
-  --gold:#bd9a52;
-  --cream:#faf8f0;
-  --white:#fff;
-}
-
-* {box-sizing:border-box;margin:0;padding:0}
-
-html {scroll-behavior:smooth}
-
-body {
-  background:var(--cream);
-  color:var(--dark);
-  font-family:'Poppins',sans-serif;
-  line-height:1.8;
-}
-
-button {font-family:inherit;cursor:pointer}
-
-.cover {
-  min-height:100vh;
-  background:
-    linear-gradient(rgba(38,61,48,.78),rgba(38,61,48,.86)),
-    url('https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200');
-  background-size:cover;
-  background-position:center;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  color:white;
-  padding:25px;
-}
-
-.cover-inner {
-  max-width:650px;
-  border:1px solid var(--gold);
-  padding:45px 25px;
-  outline:1px solid rgba(255,255,255,.3);
-  outline-offset:8px;
-}
-
-.cover .arabic {
-  font-family:'Amiri',serif;
-  font-size:35px;
-  color:#e8d19a;
-}
-
-.cover h1 {
-  font-family:'Playfair Display',serif;
-  font-size:clamp(35px,7vw,55px);
-  color:#e8d19a;
-  line-height:1.2;
-  margin:20px 0;
-}
-
-.cover p {font-size:13px}
-
-.btn {
-  display:inline-block;
-  margin-top:25px;
-  padding:12px 28px;
-  border:0;
-  border-radius:30px;
-  background:var(--gold);
-  color:#fff;
-  text-decoration:none;
-  font-weight:500;
-}
-
-.btn:hover {opacity:.85}
-
-section {
-  padding:75px 20px;
-  text-align:center;
-}
-
-.container {max-width:760px;margin:auto}
-
-.eyebrow {
-  color:var(--gold);
-  letter-spacing:3px;
-  font-size:12px;
-  text-transform:uppercase;
-}
-
-h2 {
-  font-family:'Playfair Display',serif;
-  font-size:34px;
-  color:var(--green);
-  margin:12px 0 22px;
-}
-
-.arabic-text {
-  font-family:'Amiri',serif;
-  font-size:30px;
-  color:var(--green);
-  margin-bottom:18px;
-}
-
-.intro {background:var(--sage)}
-
-.name {
-  font-family:'Playfair Display',serif;
-  font-size:clamp(30px,6vw,43px);
-  color:var(--green);
-  margin:18px 0;
-}
-
-.parents {color:#657365;font-size:14px}
-
-.divider {
-  width:75px;
-  height:2px;
-  background:var(--gold);
-  margin:25px auto;
-}
-
-.countdown {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:10px;
-  max-width:500px;
-  margin:30px auto;
-}
-
-.time-box {
-  background:var(--green);
-  color:white;
-  border-radius:12px;
-  padding:15px 5px;
-}
-
-.time-box strong {
-  display:block;
-  font-size:28px;
-  color:#f0d69b;
-}
-
-.time-box span {font-size:11px}
-
-.details {
-  background:var(--green);
-  color:white;
-}
-
-.details h2 {color:#f0d69b}
-
-.details .eyebrow {color:#e6cb8b}
-
-.detail-card {
-  background:rgba(255,255,255,.09);
-  border:1px solid rgba(230,203,139,.5);
-  padding:22px;
-  margin:15px auto;
-  border-radius:15px;
-}
-
-.detail-card h3 {
-  color:#f0d69b;
-  font-family:'Playfair Display',serif;
-  margin-bottom:8px;
-}
-
-.detail-card p {font-size:14px}
-
-.gold-btn {
-  display:inline-block;
-  background:#d1b16e;
-  color:#263d30;
-  padding:12px 24px;
-  border-radius:30px;
-  text-decoration:none;
-  font-size:13px;
-  font-weight:600;
-  margin-top:15px;
-}
-
-.closing {background:var(--sage)}
-
-footer {
-  background:var(--dark);
-  color:white;
-  padding:30px 15px;
-  text-align:center;
-  font-size:12px;
-}
-
-.share {
-  background:#248b54;
-  color:white;
-  padding:13px 25px;
-  display:inline-block;
-  border-radius:30px;
-  text-decoration:none;
-  margin-top:15px;
-}
-
-@media(max-width:480px) {
-  section {padding:60px 18px}
-  h2 {font-size:29px}
-  .cover-inner {padding:35px 17px}
-  .time-box strong {font-size:23px}
-}
+:root{--sage:#64745e;--deep:#344535;--pale:#edf0e7;--gold:#c5a45e;--ink:#263329}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#e8e9e1;color:var(--ink);font-family:'DM Sans',sans-serif}
+.page{max-width:520px;min-height:100vh;margin:auto;background:var(--pale);overflow:hidden;box-shadow:0 0 40px #00000012}
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:38px 24px;background:linear-gradient(180deg,#28382bc9,#344535a8),url('https://images.unsplash.com/photo-1519817650390-64a93db51149?auto=format&fit=crop&w=1200&q=85') center/cover}
+.hero:before{content:"";position:absolute;inset:14px;border:1px solid #d4bd7d;border-radius:180px 180px 18px 18px;pointer-events:none}
+.hero-inner{position:relative;color:#fff;max-width:410px}
+.ornament{color:#e4cb8b;font-size:30px;letter-spacing:8px;margin-bottom:15px}
+.kicker{letter-spacing:3px;text-transform:uppercase;font-size:11px;color:#f0dfb6}
+.hero h1{font:600 clamp(34px,9vw,48px)/1.15 'Playfair Display',serif;margin:18px 0 12px;color:#fff}
+.hero .subtitle{font-size:14px;letter-spacing:1px;color:#f5edda}
+.hero-photo{width:190px;height:270px;object-fit:contain;object-position:center bottom;margin:20px auto 14px;display:block;filter:drop-shadow(0 10px 18px #0005)}
+.gold-line{width:75px;height:1px;background:var(--gold);margin:18px auto}
+button,.btn{border:0;border-radius:30px;padding:13px 24px;background:var(--gold);color:#263329;font-weight:700;font-family:inherit;text-decoration:none;display:inline-block;cursor:pointer}
+section{padding:54px 26px;text-align:center}
+.section-label{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#8c7848}
+h2{font:600 30px/1.2 'Playfair Display',serif;color:var(--deep);margin:12px 0 18px}
+p{line-height:1.8;font-size:14px}
+.arabic{font-family:serif;font-size:25px;line-height:2;color:var(--deep);margin:22px 0}
+.child-name{font:600 31px 'Playfair Display',serif;color:var(--deep);margin:14px 0}
+.parents{color:#697365}
+.photo-wrap{background:#fff;border:1px solid #d9c58d;border-radius:180px 180px 16px 16px;padding:12px 12px 0;max-width:260px;margin:24px auto 0;overflow:hidden}
+.photo-wrap img{width:100%;height:330px;object-fit:contain;object-position:center bottom;display:block}
+.countdown{display:flex;gap:9px;justify-content:center;margin:24px 0}
+.timebox{background:#fff;border:1px solid #ded7c1;border-radius:12px;padding:13px 7px;min-width:65px}
+.timebox strong{display:block;font:600 25px 'Playfair Display',serif;color:var(--sage)}
+.timebox span{font-size:9px;text-transform:uppercase;letter-spacing:1px;color:#778071}
+.details{background:#fff;border-radius:18px;padding:22px 18px;margin:22px 0;border:1px solid #e5dcc6}
+.detail{padding:12px 0;border-bottom:1px solid #eee9dc;font-size:14px}
+.detail:last-child{border:0}
+.detail b{display:block;color:var(--sage);font-size:11px;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px}
+.map{margin-top:16px}
+.share{margin-top:12px;background:var(--deep);color:white}
+.note{font-size:12px;color:#778071}
+footer{background:var(--deep);color:#f4eddb;padding:38px 24px;text-align:center}
+footer h2{color:#f0d99e}
+.music-control{position:fixed;right:max(16px,calc((100vw - 520px)/2 + 16px));bottom:18px;z-index:5;width:48px;height:48px;border-radius:50%;padding:0;background:var(--gold);box-shadow:0 4px 15px #0003;font-size:18px}
+@media(max-width:380px){.hero-photo{height:235px}.timebox{min-width:57px}.timebox strong{font-size:22px}}
 </style>
 </head>
-
 <body>
-
-<!-- HALAMAN PEMBUKA -->
-<div class="cover" id="cover">
-  <div class="cover-inner">
-    <div class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-    <p>UNDANGAN WALIMATUL KHITAN</p>
-    <h1>M. Assyaqi<br>Alghifari</h1>
-    <div class="divider"></div>
-    <p>Dengan memohon rahmat dan ridho Allah SWT,<br>
-    kami mengundang Bapak/Ibu/Saudara/i<br>
-    untuk menghadiri acara khitanan putra kami.</p>
-    <a href="#home" class="btn" onclick="openInvitation()">
-      ✦ Buka Undangan ✦
-    </a>
+<div class="page">
+<header class="hero" id="home">
+  <div class="hero-inner">
+    <div class="ornament">✦ ۞ ✦</div>
+    <div class="kicker">Walimatul Khitan</div>
+    <h1>Undangan<br>Khitanan</h1>
+    <div class="subtitle">Dengan memohon rahmat dan ridha Allah SWT</div>
+    <img class="hero-photo" src="foto-assyaqi.webp" alt="M. Assyaqi Alghifari">
+    <div class="gold-line"></div>
+    <div class="kicker">M. Assyaqi Alghifari</div>
+    <p style="margin:22px 0 8px">Sabtu, 02 Januari 2027</p>
+    <button onclick="openInvitation()">Buka Undangan</button>
   </div>
-</div>
+</header>
 
-<!-- ISI UNDANGAN -->
-<main id="home" hidden>
-
-<section class="intro">
-  <div class="container">
-    <div class="arabic-text">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ</div>
-    <div class="eyebrow">Dengan penuh rasa syukur</div>
-    <h2>Walimatul Khitan</h2>
-    <p>
-      Atas limpahan rahmat dan karunia Allah SWT,
-      kami bermaksud menyelenggarakan acara
-      walimatul khitan putra kami.
-    </p>
-    <div class="divider"></div>
-    <div class="name">M. Assyaqi Alghifari</div>
-    <p class="parents">
-      Putra dari<br>
-      <strong>Bapak Isep &amp; Ibu Elih</strong>
-    </p>
-  </div>
-</section>
-
+<main>
 <section>
-  <div class="container">
-    <div class="eyebrow">Save the date</div>
-    <h2>Menuju Hari Bahagia</h2>
-    <p>Sabtu, 02 Januari 2027</p>
-
-    <div class="countdown">
-      <div class="time-box">
-        <strong id="days">00</strong>
-        <span>Hari</span>
-      </div>
-      <div class="time-box">
-        <strong id="hours">00</strong>
-        <span>Jam</span>
-      </div>
-      <div class="time-box">
-        <strong id="minutes">00</strong>
-        <span>Menit</span>
-      </div>
-      <div class="time-box">
-        <strong id="seconds">00</strong>
-        <span>Detik</span>
-      </div>
-    </div>
-  </div>
+  <div class="section-label">Assalamu'alaikum Warahmatullahi Wabarakatuh</div>
+  <div class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+  <p>Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan acara khitanan putra kami. Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
+  <div class="photo-wrap"><img src="foto-assyaqi.webp" alt="Foto M. Assyaqi Alghifari"></div>
+  <div class="child-name">M. Assyaqi Alghifari</div>
+  <div class="parents">Putra dari Bapak Isep dan Ibu Elih</div>
 </section>
 
-<section class="details">
-  <div class="container">
-    <div class="eyebrow">Informasi acara</div>
-    <h2>Detail Acara</h2>
-
-    <div class="detail-card">
-      <h3>Hari &amp; Tanggal</h3>
-      <p>Sabtu, 02 Januari 2027</p>
-    </div>
-
-    <div class="detail-card">
-      <h3>Waktu</h3>
-      <p>09.00 WIB s.d Selesai</p>
-    </div>
-
-    <div class="detail-card">
-      <h3>Tempat</h3>
-      <p>Kp. Sawah Asep RT 011 RW 004</p>
-      <a class="gold-btn"
-        href="https://www.google.com/maps?q=-6.738559,106.822294"
-        target="_blank" rel="noopener">
-        📍 Buka Google Maps
-      </a>
-    </div>
+<section style="background:#e3e8dc">
+  <div class="section-label">Save The Date</div>
+  <h2>Menuju Hari Bahagia</h2>
+  <div class="countdown" id="countdown">
+    <div class="timebox"><strong id="days">--</strong><span>Hari</span></div>
+    <div class="timebox"><strong id="hours">--</strong><span>Jam</span></div>
+    <div class="timebox"><strong id="minutes">--</strong><span>Menit</span></div>
+    <div class="timebox"><strong id="seconds">--</strong><span>Detik</span></div>
   </div>
-</section>
-
-<section class="closing">
-  <div class="container">
-    <div class="eyebrow">Merupakan kehormatan bagi kami</div>
-    <h2>Doa &amp; Harapan</h2>
-    <p>
-      Merupakan suatu kebahagiaan dan kehormatan
-      bagi kami apabila Bapak/Ibu/Saudara/i
-      berkenan hadir untuk memberikan doa restu
-      kepada putra kami.
-    </p>
-
-    <div class="divider"></div>
-
-    <div class="arabic-text">
-      جَزَاكُمُ اللَّهُ خَيْرًا كَثِيرًا
-    </div>
-    <p>Jazakumullahu Khairan Katsiran</p>
-    <br>
-    <p>Hormat kami,</p>
-    <h2 style="font-size:25px">Bapak Isep &amp; Ibu Elih</h2>
-
-    <a href="#" class="share" onclick="shareInvitation(event)">
-      ♧ Bagikan Undangan
-    </a>
+  <div class="details">
+    <div class="detail"><b>Hari dan Tanggal</b>Sabtu, 02 Januari 2027</div>
+    <div class="detail"><b>Waktu</b>09.00 WIB s.d. selesai</div>
+    <div class="detail"><b>Tempat</b>Kp. Sawah Asep RT 011 RW 004</div>
+    <a class="btn map" target="_blank" rel="noopener" href="https://www.google.com/maps?q=-6.738559,106.822294">Lihat Lokasi di Google Maps</a>
   </div>
+  <p class="note">Kehadiran serta doa restu Bapak/Ibu/Saudara/i merupakan kebahagiaan bagi kami.</p>
+  <button class="share" onclick="shareInvitation()">Bagikan Undangan</button>
 </section>
-
-<footer>
-  <p>Walimatul Khitan</p>
-  <p>M. Assyaqi Alghifari</p>
-  <p style="margin-top:10px;color:#d1b16e">
-    Semoga menjadi anak yang sholeh.
-  </p>
-</footer>
-
 </main>
-
+<footer>
+  <div class="ornament">✦</div>
+  <h2>Jazakumullahu Khairan</h2>
+  <p>Atas doa dan kehadiran Bapak/Ibu/Saudara/i, kami sekeluarga mengucapkan terima kasih.</p>
+  <p style="font-size:12px">Wassalamu'alaikum Warahmatullahi Wabarakatuh</p>
+  <div class="gold-line"></div>
+  <div style="font:20px 'Playfair Display',serif">Bapak Isep &amp; Ibu Elih</div>
+</footer>
+</div>
+<audio id="bgMusic" src="musik.mp3" loop preload="auto"></audio>
+<button class="music-control" id="musicButton" onclick="toggleMusic()" aria-label="Putar atau jeda musik">♫</button>
 <script>
-function openInvitation() {
-  document.getElementById('cover').style.display = 'none';
-  document.getElementById('home').hidden = false;
-  window.scrollTo(0,0);
-}
-
-// Hitung mundur: 2 Januari 2027 pukul 09.00 WIB
 const eventDate = new Date('2027-01-02T09:00:00+07:00').getTime();
-
-function updateCountdown() {
-  const now = Date.now();
-  const distance = eventDate - now;
-
-  if (distance <= 0) {
-    ['days','hours','minutes','seconds'].forEach(id => {
-      document.getElementById(id).textContent = '00';
-    });
-    return;
-  }
-
-  document.getElementById('days').textContent =
-    Math.floor(distance / 86400000);
-
-  document.getElementById('hours').textContent =
-    Math.floor((distance % 86400000) / 3600000);
-
-  document.getElementById('minutes').textContent =
-    Math.floor((distance % 3600000) / 60000);
-
-  document.getElementById('seconds').textContent =
-    Math.floor((distance % 60000) / 1000);
+function updateCountdown(){
+ const diff=eventDate-Date.now();
+ if(diff<=0){document.getElementById('countdown').innerHTML='<p>Acara sedang berlangsung atau telah dimulai.</p>';return;}
+ document.getElementById('days').textContent=Math.floor(diff/86400000);
+ document.getElementById('hours').textContent=Math.floor(diff%86400000/3600000);
+ document.getElementById('minutes').textContent=Math.floor(diff%3600000/60000);
+ document.getElementById('seconds').textContent=Math.floor(diff%60000/1000);
 }
-
-updateCountdown();
-setInterval(updateCountdown,1000);
-
-// Bagikan melalui WhatsApp
-function shareInvitation(event) {
-  event.preventDefault();
-
-  const url = window.location.href;
-  const message =
-    'Assalamu’alaikum Wr. Wb.\n\n' +
-    'Kami mengundang Bapak/Ibu untuk menghadiri ' +
-    'Walimatul Khitan putra kami:\n\n' +
-    'M. Assyaqi Alghifari\n' +
-    'Sabtu, 02 Januari 2027\n' +
-    'Pukul 09.00 WIB s.d Selesai\n' +
-    'Kp. Sawah Asep RT 011 RW 0\n\n' +
-    'Informasi undangan: ' + url + '\n\n' +
-    'Wassalamu’alaikum Wr. Wb.';
-
-  window.open(
-    'https://wa.me/?text=' + encodeURIComponent(message),
-    '_blank'
-  );
+updateCountdown();setInterval(updateCountdown,1000);
+const music=document.getElementById('bgMusic');
+async function openInvitation(){document.getElementById('home').scrollIntoView({behavior:'smooth'});document.querySelector('main').scrollIntoView({behavior:'smooth'});try{await music.play();document.getElementById('musicButton').textContent='Ⅱ';}catch(e){}}
+async function toggleMusic(){const b=document.getElementById('musicButton');if(music.paused){try{await music.play();b.textContent='Ⅱ';}catch(e){b.textContent='♫';}}else{music.pause();b.textContent='♫';}}
+async function shareInvitation(){
+ const data={title:'Undangan Khitanan M. Assyaqi Alghifari',text:'Dengan hormat, kami mengundang Bapak/Ibu/Saudara/i untuk hadir pada acara khitanan M. Assyaqi Alghifari, Sabtu 02 Januari 2027 pukul 09.00 WIB s.d. selesai, di Kp. Sawah Asep RT 011 RW 0.\\n\\nMohon buka tautan undangan ini: '+location.href};
+ if(navigator.share){try{await navigator.share(data)}catch(e){}}else{try{await navigator.clipboard.writeText(data.text);alert('Teks undangan berhasil disalin. Silakan tempel di WhatsApp.')}catch(e){prompt('Salin teks undangan ini:',data.text)}}
 }
 </script>
-
 </body>
 </html>
